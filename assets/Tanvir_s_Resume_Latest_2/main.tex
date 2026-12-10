@@ -13,14 +13,13 @@
 %                 \threadEvidence (or \threadEvidenceCore, without the reranker follow-up),
 %                 \threadAvatars, \threadAvatarsBrief, \threadGrounding
 \providecommand{\cvProfile}{%
-I am a Research Assistant at the Machine Intelligence Lab, where I build and measure
-speech-driven talking-avatar systems. My own research asks one question in two settings: when a
+At the Machine Intelligence Lab, I build and measure speech-driven talking avatars. My own research asks one question in two settings: when a
 model retains useful information in an intermediate representation, can the next stage actually
-use it? I study this in multi-hop question answering, where supporting evidence can be retrieved
-and still never reach the answer, and in talking avatars, where the speech model's states and the
-renderer's measurements decide what the face can do. I have \textbf{four co-authored papers} in
-\textit{Neurocomputing}, \textit{PLOS ONE}, AACL-IJCNLP 2026 and IEEE ICCIT 2025, and
-first-author manuscripts in preparation on both questions.}
+use it? In multi-hop question answering,
+I trace supporting passages from retrieval to the reader's answer. In avatars, I measure what speech
+states reveal about lip motion at playback and how renderers respond to motion.
+I have \textbf{four co-authored papers} in \textit{Neurocomputing}, \textit{PLOS ONE},
+AACL-IJCNLP 2026 and IEEE ICCIT 2025.}
 \providecommand{\cvInterests}{%
 \prow{Vision and language}{Computer vision and natural language processing; image and
 video representation learning; multimodal fusion; long-video understanding; evidence
@@ -94,19 +93,16 @@ matched budget; a selection add-on gained little over fine-tuned cross-encoders,
 answer gain was established.}
 {https://tanvirahmedkhan74.github.io/research/erl/}}
 \newcommand{\threadEvidence}{\threadEvidenceCore
-\wipline{Follow-up: Capacity-Gated Sparse Weight Repair for Multi-Hop Evidence Reranking}
-{Lead author, preregistered}
-{A linear probe on a frozen reranker recovers evidence signal that its scoring head does not use;
-confirmation pending.}
+\wipline{Small Cross-Encoders Know More Than They Score: Recovering Latent Multi-Hop Evidence with a Linear Readout}
+{Lead author, preregistered study}
+{A linear readout on frozen MiniLM improved evidence ranking and two-hop answer F1 on MuSiQue. Answer gains on three- and four-hop questions were inconclusive.}
 {https://tanvirahmedkhan74.github.io/research/cg-swr/}}
 
 \newcommand{\threadAvatars}{%
 \thread{Speech-driven talking avatars}
 \wip{Deadline-Available Speech States for Full-Duplex Avatar Articulation}
 {Lead author\enspace\textperiodcentered\enspace Manuscript in preparation}
-{Most of the apparent lookahead a streaming speech model offers for lip motion comes from its
-decoding schedule and costs no delay; waiting a further 160\,ms improved lip-aperture prediction by
-far less than the margin set in advance.}
+{In PersonaPlex replay, the state available at playback predicted lip aperture better than token embeddings alone. After correcting audio--video offsets, waiting another 160\,ms added little.}
 {https://tanvirahmedkhan74.github.io/research/deadline-articulation/}
 \wip{A Frozen-Index Audit of Finite-Difference Probes in One Released Talking-Head Renderer}
 {Lead author\enspace\textperiodcentered\enspace Manuscript in preparation}
@@ -120,8 +116,7 @@ was partial, and the original local-linearity check still fails.}
 \thread{Speech-driven talking avatars}
 \wipline{Deadline-Available Speech States for Full-Duplex Avatar Articulation}
 {Lead author, in preparation}
-{Most of the lookahead a streaming speech model seems to offer for lip motion comes from its
-decoding schedule; waiting longer added little.}
+{In PersonaPlex replay, the hidden state at playback helped predict lip aperture. Waiting longer added little.}
 {https://tanvirahmedkhan74.github.io/research/deadline-articulation/}
 \wipline{A Frozen-Index Audit of Finite-Difference Probes in One Released Talking-Head Renderer}
 {Lead author, in preparation}
